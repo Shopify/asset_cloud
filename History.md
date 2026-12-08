@@ -10,6 +10,7 @@
     bucket.write("photos/photo.jpg", source)
   end
   ```
+* Stop requiring `addressable`. asset_cloud hasn't used or declared it since 2.5.3, so `require "asset_cloud"` raised `LoadError` in apps that didn't have it through another gem.
 
 ## Version 2.7.3, 2025-07-31
 
